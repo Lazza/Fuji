@@ -1,0 +1,20 @@
+[project]
+name = "Fuji"
+version = "1.2.0"
+description = "macOS forensic acquisition made simple"
+readme = "README.md"
+authors = [
+    { name = "Andrea Lazzarotto" }
+]
+requires-python = ">=3.10,<3.11"
+dependencies = [
+    "dmgbuild @ git+https://github.com/dmgbuild/dmgbuild/@75c8a6c7835c5b73dfd4510d92a8f357f93a5fbf",
+    "humanize==4.9.0",
+    "pyinstaller==6.6.0",
+    "wxPython==4.2.0",
+]
+
+[tool.uv]
+package = false
+python-preference = "only-system"
+python-downloads = "never"
